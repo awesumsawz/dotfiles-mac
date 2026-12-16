@@ -1,7 +1,6 @@
 after-login-command = []
 after-startup-command = [
-  'exec-and-forget borders active_color=0xFFFF79C6 inactive_color=0x88888888 width=5.0',
-  'exec-and-forget sketchybar'
+  'exec-and-forget borders active_color=0xFFFF79C6 inactive_color=0x88888888 width=5.0'
 ]
 
 start-at-login = true
@@ -127,7 +126,7 @@ run = 'layout tiling'
     inner.vertical =   12
     outer.left =       8
     outer.bottom =     8
-    outer.top =        28
+    outer.top =        8
     outer.right =      8
 
 [mode.main.binding]
@@ -137,7 +136,6 @@ run = 'layout tiling'
     alt-q = 'exec-and-forget open -a /Applications/Ghostty.app'
     alt-c = 'exec-and-forget open -a /Applications/Cursor.app'
     
-    alt-shift-r = ['exec-and-forget /opt/homebrew/bin/sketchybar --reload']
 
     alt-period = 'layout tiles horizontal vertical'
     alt-y = 'layout accordion horizontal vertical'

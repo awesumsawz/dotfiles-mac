@@ -1,5 +1,5 @@
 tap "hashicorp/tap"
-tap "FelixKratz/formulae" # Sketchybar dependency
+tap "FelixKratz/formulae" # borders
 tap "oven-sh/bun"
 
 cask "macfuse"
@@ -24,7 +24,6 @@ brew "btop"
 brew "stow"
 brew "gh"
 brew "ansible"
-brew "sketchybar"
 brew "borders"
 # brew "tmux"
 brew "ripgrep"

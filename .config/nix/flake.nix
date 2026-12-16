@@ -72,7 +72,6 @@
         pkgs.raycast
         pkgs.ripgrep
         pkgs.signal-desktop
-        pkgs.sketchybar
         pkgs.speedtest-cli
         pkgs.starship
         pkgs.stow
@@ -114,10 +113,6 @@
             "aerospace"
         ];
         brews = [
-          {
-            name = "sketchybar";
-            start_service = true;
-          }
           {
             name = "borders";
             start_service = true;
