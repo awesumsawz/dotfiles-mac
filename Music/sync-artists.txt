@@ -1,0 +1,68 @@
+# Artists to sync to the iPod — one per line, must match a directory name
+# under ~/Music/Library exactly. Blank lines and # comments ignored.
+
+Angels & Airwaves
+Angine De Poitrine
+Anti-Flag
+Arctic Monkeys
+Barenaked Ladies
+Ben Folds Five
+Blink-182
+Box Car Racer
+Charles Mingus
+Cheesy Nirvosa
+Chillhop Music
+Coldplay
+Daft Punk
+Dashboard Confessional
+Dave Brubeck
+Dave Matthews & Tim Reynolds
+Dave Matthews Band
+Disturbed
+Eiffel 65
+Ella Fitzgerald & Louis Armstrong
+Fall Out Boy
+Finger Eleven
+Foo Fighters
+Gorillaz
+Green Day
+Half Alive
+Hawthorne Heights
+Honey Revenge
+Imagine Dragons
+Jimmy Eat World
+John Coltrane
+King Gizzard & The Lizard Wizard
+Led Zeppelin
+Linkin Park
+Liquid Tension Experiment
+MGMT
+Metallica
+Miles Davis
+Modest Mouse
+My Chemical Romance
+Neck Deep
+New Found Glory
+Nirvana
+Owl City
+Panic! at the Disco
+Pink Floyd
+Pretty Lights
+Rage Against The Machine
+Rise Against
+Skrillex
+Slipknot
+Smash Mouth
+Something Corporate
+Straylight Run
+Sum 41
+TOOL
+Taking Back Sunday
+Tenacious D
+Thelonious Monk
+The All-American Rejects
+The Dave Brubeck Quartet
+The Glitch Mob
+The Smashing Pumpkins
+The Strokes
+Walk the Moon
